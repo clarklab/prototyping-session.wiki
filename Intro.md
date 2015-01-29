@@ -1,1 +1,0 @@
-Welcome to the prototyping-session wiki! Content coming soon!
